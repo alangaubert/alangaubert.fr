@@ -944,7 +944,13 @@ main > * {
   text-align: center;
   font-size: 0.78rem;
   color: var(--color-text-light);
+  line-height: 1.9;
   margin-bottom: 2rem;
+}
+
+.competences-legend .legend-item {
+  display: inline-block;
+  margin: 0 0.35rem;
 }
 
 .competences-grid {
@@ -953,6 +959,14 @@ main > * {
   gap: 1.5rem;
   max-width: 1300px;
   margin: 0 auto 2.5rem auto;
+}
+
+.competences-section .competences-grid:last-child {
+  margin-bottom: 0;
+}
+
+#soft-skills .competences-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .competence-card {
@@ -1032,6 +1046,7 @@ main > * {
 .level-1 { background: rgba(253, 226, 226, 0.12); color: #fca5a5; border-color: rgba(245, 194, 194, 0.25); }
 .level-2 { background: rgba(255, 239, 216, 0.10); color: #fbbf24; border-color: rgba(255, 217, 161, 0.25); }
 .level-3 { background: rgba(227, 247, 230, 0.10); color: #6ee7b7; border-color: rgba(184, 235, 193, 0.25); }
+.level-4 { background: rgba(96, 165, 250, 0.14); color: #93c5fd; border-color: rgba(147, 197, 253, 0.32); }
 
 /* AC (apprentissages critiques) */
 .ac-list {
@@ -1070,6 +1085,21 @@ main > * {
 
 .ac-item-header:hover .ac-chevron {
   color: #fff;
+}
+
+.ac-item-header:hover .level-badge {
+  background: rgba(11, 15, 25, 0.85);
+}
+
+.ac-item-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.ac-item-actions .level-badge {
+  margin-left: 0;
 }
 
 .ac-chevron {
@@ -1167,6 +1197,7 @@ footer {
   .quick-nav-grid,
   .projets-grid,
   .competences-grid,
+  #soft-skills .competences-grid,
   .etudes-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
